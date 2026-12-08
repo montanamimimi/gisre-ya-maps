@@ -28,7 +28,6 @@ class GisObjectsMapsPlugin {
     $this->tablename = $wpdb->prefix . "reomap";
     $this->orgstable = $wpdb->prefix . "orgdata";
     $this->geotable = $wpdb->prefix . "geodata";
-    $this->create_post_type();
 
     add_action('init', array($this, 'loadTextDomain') );
     add_action('wp_enqueue_scripts', array($this, 'loadAssets'));    
@@ -52,10 +51,6 @@ class GisObjectsMapsPlugin {
     load_plugin_textdomain('gisre-plugin', false, dirname(plugin_basename(__FILE__)) . '/languages/');
   }
 
-  protected function create_post_type() {
-    add_action( 'init', array( $this, 'custom_post_type'));
-  }
-
   function menuItems( $items, $args ) {
 
     if ( 'headerMenuLocation' === $args->theme_location ) {
@@ -77,15 +72,6 @@ class GisObjectsMapsPlugin {
 
 		return $items;
 
-  }
-
-  function custom_post_type() {
-    register_post_type( 'ymap', [
-      'public' => true, 
-      'label' => 'YMaps',
-      'menu_icon' => 'dashicons-location-alt',
-      'show_in_rest' => true,
-    ]);
   }
 
   function activate() {
