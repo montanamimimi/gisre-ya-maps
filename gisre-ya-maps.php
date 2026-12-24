@@ -480,10 +480,6 @@ class GisObjectsMapsPlugin {
       return plugin_dir_path(__FILE__) . 'inc/template-orgdata.php';
     } 
 
-    if (is_page('mges-table') OR is_page(1260)) {
-      return plugin_dir_path(__FILE__) . 'inc/template-mgesdata.php';
-    } 
-
     if (is_page('newobject')) {
       return plugin_dir_path(__FILE__) . 'inc/template-newobject.php';
     } 
