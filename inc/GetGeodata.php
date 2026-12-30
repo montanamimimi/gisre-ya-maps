@@ -33,6 +33,7 @@ class GetGeodata {
             $object->absolute = $item->absolute;
             $object->truthplace = $item->truthplace;
             $object->year = $item->year;
+            $object->translated = $item->translated;
 
             if ($item->translated && ($current_lang == 'en')) {                
                 $object->name = $item->name_en;

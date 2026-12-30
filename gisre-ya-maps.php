@@ -464,9 +464,9 @@ class GisObjectsMapsPlugin {
       return plugin_dir_path(__FILE__) . 'inc/template-winddata-old.php';
     }     
 
-    if (is_page('geodata') OR is_page(1256)) {
-      return plugin_dir_path(__FILE__) . 'inc/template-geodata.php';
-    } 
+    // if (is_page('geodata') OR is_page(1256)) {
+    //   return plugin_dir_path(__FILE__) . 'inc/template-geodata.php';
+    // } 
 
     if (is_page('geomap') OR is_page(1253)) {
       return plugin_dir_path(__FILE__) . 'inc/template-geomap.php';
